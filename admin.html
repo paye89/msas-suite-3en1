@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Suite MSAS 3-en-1</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; background: #f4f6f5; color: #14211b; }
+    .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    h1 { font-size: 1.25rem; margin: 0 0 6px; }
+    h2 { font-size: 1rem; margin: 0 0 10px; color: #0f766e; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #e5e7eb; }
+    .btn { display: inline-block; padding: 10px 14px; border-radius: 8px; background: #0f766e; color: #fff; text-decoration: none; font-weight: 600; margin-top: 8px; }
+    .muted { color: #4b5563; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Espace Gestionnaire — MSAS SERVICES</h1>
+    <p class="muted">Dakar, Sénégal • Support : +221 77 690 13 11 • Wave : 77 690 13 11 • Orange Money : 545441</p>
+    <a class="btn" href="./">Ouvrir la vitrine client (index.html)</a>
+  </div>
+
+  <div class="card">
+    <h2>Boutiques pilotes (essai jusqu'au 2027-01-02)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Boutique</th>
+          <th>WhatsApp</th>
+          <th>Clé</th>
+          <th>Statut</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>MSAS SERVICES</td>
+          <td>77 690 13 11</td>
+          <td>ESSAI-DKR-001</td>
+          <td>PILOTE</td>
+        </tr>
+        <tr>
+          <td>Touboutik</td>
+          <td>76 324 10 40</td>
+          <td>ESSAI-DKR-002</td>
+          <td>ESSAI</td>
+        </tr>
+        <tr>
+          <td>Didi Shops</td>
+          <td>78 453 85 43</td>
+          <td>ESSAI-DKR-003</td>
+          <td>ESSAI</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Procédure de renouvellement (relances J-5 dès le 28 déc. 2026)</h2>
+    <p class="muted">
+      1. Vérifier le paiement Wave (77 690 13 11) ou Orange Money (545441) : 5 000 / 10 000 / 20 000 FCFA.<br />
+      2. Mettre à jour <code>status</code> = ACTIF et <code>expires_at</code> (AAAA-MM-JJ) dans Google Sheets.<br />
+      3. Demander un Export JSON au client et confirmer sur WhatsApp.
+    </p>
+  </div>
+</body>
+</html>
